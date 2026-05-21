@@ -22,13 +22,13 @@ function generarColorHexAleatorio() {
 
 function cambiarColores() {
 
-  let colorAnteriorArriba = window.getComputedStyle(arriba).backgroundColor;
+  let colorAnteriorAbajo = window.getComputedStyle(abajo).backgroundColor;
 
   let nuevoColor = generarColorHexAleatorio();
 
-  arriba.style.backgroundColor = nuevoColor;
-
-  abajo.style.backgroundColor = colorAnteriorArriba;
+  arriba.style.backgroundColor = colorAnteriorAbajo;
+  
+  abajo.style.backgroundColor = nuevoColor;
 
   codigoColor.textContent = nuevoColor;
 
